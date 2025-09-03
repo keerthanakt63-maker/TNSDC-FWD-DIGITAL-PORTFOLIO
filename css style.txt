@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.job-search {
+    padding: 2rem;
+    text-align: center;
+    background: white;
+}
+
+.job-search input {
+    padding: 0.5rem;
+    width: 300px;
+}
+
+.job-search button {
+    padding: 0.6rem 1rem;
+    background: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.job-listings {
+    padding: 2rem;
+}
+
+.job-card {
+    background: white;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-left: 5px solid #007bff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #333;
+    color: white;
+    margin-top: 2rem;
+}
